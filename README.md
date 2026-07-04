@@ -4,6 +4,7 @@ Some hacks for Pokemon Mystery Dungeon: Red Rescue Team (US)
 ### Cheats (Codebreaker)
 - Unlock / lock friend areas
 - P1/P2 Inmortality (Max hp and full belly)
+- Infinite gold in hand
 
 ### Scripts (mgba)
 - Unlock / lock friend areas
