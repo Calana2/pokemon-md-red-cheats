@@ -9,6 +9,7 @@ Some hacks for Pokemon Mystery Dungeon: Red Rescue Team (US)
 - Unlock / lock friend areas
 - P1/P2 Inmortality (Max hp and full belly)
 - Guaranteed recruitment
+- Dungeon wallcrawler
 
 ### Usage
 - Load script in mgba: Tools/Scripting/File/Load script...
